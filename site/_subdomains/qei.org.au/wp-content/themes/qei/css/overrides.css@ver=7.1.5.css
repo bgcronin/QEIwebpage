@@ -301,6 +301,7 @@ p iframe {
   padding-left: 30px;
 }
 
+/*
 .sunnies-donate-form .gform_footer:before,
 .donate-foms .gform_footer:before {
   content: "";
@@ -312,10 +313,11 @@ p iframe {
   pointer-events: none;
   position: absolute;
   z-index: 999;
-  background: url(../images/lock.svg)
+  background: url(../../../../../../wp-content/themes/qei/images/lock.svg)
     no-repeat;
   background-position: calc(50% - 30px) center;
 }
+*/
 
 /*------------------------------------------
   Global Donate Form
