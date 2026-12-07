@@ -1,11 +1,11 @@
 {
-  "css_files": 640,
+  "css_files": 642,
   "css_urls_rewritten": 16,
-  "form_controls_disabled": 13102,
-  "forms_disabled": 1837,
+  "form_controls_disabled": 13066,
+  "forms_disabled": 1835,
   "html_files": 601,
-  "links_rewritten": 7260,
+  "links_rewritten": 7262,
   "robots_txt_written": 1,
-  "tracking_nodes_removed": 5792,
+  "tracking_nodes_removed": 5884,
   "transactions_disabled": 12
 }
